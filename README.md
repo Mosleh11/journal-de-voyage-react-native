@@ -66,4 +66,18 @@ L'entité principale est l'objet `Photo`, stocké au format JSON dans AsyncStora
 | Rédaction du README et des schémas | Groupe | Terminé |
 | Préparation des slides de présentation | Groupe | Terminé |
 
+Voici la section finale à ajouter à la fin de votre fichier **README.md**. J'ai organisé les captures d'écran sous forme de galerie pour que le rendu soit clair et professionnel sur GitHub.
 
+---
+
+## 9. Captures d'écran
+
+### Vue d'ensemble de l'interface
+
+| Caméra (Capture) | Carte Interactive | Calendrier & Filtres |
+| --- | --- | --- |
+|  |  |  |
+
+| Galerie Photos | Détail & Suppression | Profil & Statistiques |
+| --- | --- | --- |
+|  |  |  |
