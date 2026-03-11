@@ -72,12 +72,10 @@ Voici la section finale à ajouter à la fin de votre fichier **README.md**. J'a
 
 ## 9. Captures d'écran
 
-### Vue d'ensemble de l'interface
-
 | Caméra (Capture) | Carte Interactive | Calendrier & Filtres |
-| --- | --- | --- |
-|  |  |  |
+| :---: | :---: | :---: |
+| ![Caméra](./screen%201.jpeg) | ![Carte](./screen%202.jpeg) | ![Calendrier](./screen%203.jpeg) |
 
 | Galerie Photos | Détail & Suppression | Profil & Statistiques |
-| --- | --- | --- |
-|  |  |  |
+| :---: | :---: | :---: |
+| ![Galerie](./screen%204.jpeg) | ![Détails](./screen%205.jpeg) | ![Profil](./screen%206.jpeg) ||
